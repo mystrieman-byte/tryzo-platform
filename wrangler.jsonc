@@ -1,9 +1,7 @@
-
 {
   "name": "tryzo-platform",
   "compatibility_date": "2026-12-28",
   "assets": {
-    "directory": "./",
-    "binding": "ASSETS"
+    "directory": "."
   }
 }
