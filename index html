@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Discover surveys, games and rewards with TRYZO.">
+<title>TRYZO - Discover. Play. Earn.</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#0b1024;color:#fff;line-height:1.6}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 8%;border-bottom:1px solid #252b48}
+.logo{font-size:30px;font-weight:900;letter-spacing:-1px}
+.logo span{color:#a78bfa}
+.navlinks a{color:#cbd0e5;text-decoration:none;margin-left:25px;font-size:14px}
+.btn{display:inline-block;background:linear-gradient(120deg,#7c3aed,#a855f7);color:white;padding:13px 23px;border-radius:9px;text-decoration:none;font-weight:bold;border:0;cursor:pointer}
+.hero{text-align:center;padding:105px 20px 85px;background:radial-gradient(ellipse at 50% 20%,#35205f 0%,#111832 48%,#0b1024 80%)}
+.tag{color:#c4b5fd;background:#211b42;border:1px solid #514080;padding:7px 15px;border-radius:30px;font-size:12px}
+h1{font-size:clamp(43px,7vw,76px);line-height:1.1;margin:28px 0 18px}
+h1 span{color:#a78bfa}
+.hero p{color:#bdc5dc;max-width:570px;margin:0 auto 30px}
+.section{padding:65px 8%;text-align:center}
+.section h2{font-size:32px;margin-bottom:12px}
+.sub{color:#9ba6c4;margin-bottom:35px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:left}
+.item{background:#151d39;border:1px solid #293252;padding:27px;border-radius:16px}
+.item .emoji{font-size:30px}
+.item h3{margin:12px 0 7px}
+.item p{font-size:14px;color:#aab5d0}
+.cta{margin:30px 8% 70px;padding:45px 20px;text-align:center;background:linear-gradient(120deg,#34206a,#202d59);border-radius:20px}
+footer{text-align:center;padding:28px;border-top:1px solid #252b48;color:#8994af;font-size:13px}
+@media(max-width:700px){.grid{grid-template-columns:1fr}.navlinks a:not(.btn){display:none}.hero{padding:80px 20px}}
+</style>
+</head>
+<body>
+<nav>
+<div class="logo">TRY<span>ZO</span></div>
+<div class="navlinks">
+<a href="#features">Explore</a>
+<a href="#how">How it works</a>
+<a href="#join" class="btn">Get started</a>
+</div>
+</nav>
+
+<header class="hero">
+<span class="tag">YOUR REWARDS JOURNEY STARTS HERE</span>
+<h1>Discover. Play.<br><span>Earn rewards.</span></h1>
+<p>Explore exciting surveys, games and online offers. Turn your spare time into opportunities to earn rewards.</p>
+<a href="#join" class="btn">Join TRYZO for free →</a>
+</header>
+
+<section class="section" id="features">
+<h2>Find your way to rewards</h2>
+<p class="sub">Explore different ways to earn with TRYZO.</p>
+<div class="grid">
+<div class="item"><div class="emoji">📋</div><h3>Paid Surveys</h3><p>Share your opinions and discover available survey opportunities.</p></div>
+<div class="item"><div class="emoji">🎮</div><h3>Games</h3><p>Discover games and earn rewards through participating offers.</p></div>
+<div class="item"><div class="emoji">🎁</div><h3>Special Offers</h3><p>Explore apps, services and other reward opportunities.</p></div>
+</div>
+</section>
+
+<section class="section" id="how">
+<h2>How TRYZO works</h2>
+<p class="sub">A simple way to discover reward opportunities.</p>
+<div class="grid">
+<div class="item"><div class="emoji">👤</div><h3>1. Create an account</h3><p>Join TRYZO when registration becomes available.</p></div>
+<div class="item"><div class="emoji">🚀</div><h3>2. Explore opportunities</h3><p>Choose from available surveys, games and offers.</p></div>
+<div class="item"><div class="emoji">💜</div><h3>3. Collect rewards</h3><p>Track eligible rewards in your personal account.</p></div>
+</div>
+</section>
+
+<section class="cta" id="join">
+<h2>Ready to discover TRYZO?</h2>
+<p style="color:#d1c9eb;margin:12px 0 24px">Your next reward journey starts here.</p>
+<a href="mailto:hello@tryzo.com" class="btn">Stay tuned →</a>
+</section>
+
+<footer>© 2026 TRYZO. All rights reserved. · Discover. Play. Earn.</footer>
+</body>
+</html>
